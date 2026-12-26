@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WhatSkinYou | Skin Health Education</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7faf8;
+    color: #263b36;
+}
+
+header {
+    background: white;
+    padding: 22px 8%;
+    border-bottom: 1px solid #e2eae5;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #327969;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: #eaf4ef;
+}
+
+.hero h1 {
+    font-size: 40px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero p {
+    color: #60756d;
+    max-width: 550px;
+    margin: 25px auto;
+    line-height: 1.7;
+}
+
+.options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 290px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card h2 {
+    color: #327969;
+}
+
+button {
+    background: #327969;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #245c50;
+}
+
+button:focus-visible {
+    outline: 3px solid #d39b38;
+    outline-offset: 3px;
+}
+
+.section {
+    display: none;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+}
+
+.question {
+    margin: 25px 0;
+}
+
+.question label {
+    display: block;
+    margin: 10px 0;
+}
+
+select {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #b7cbc1;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #60756d;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .section {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">WhatSkin You.</div>
+</header>
+
+<section class="hero">
+
+    <h1>Understanding the skin you're in.</h1>
+
+    <p>
+        Welcome to WhatSkin You, a student-created
+        platform designed to help you explore
+        skin concerns and learn more about
+        common skin conditions.
+    </p>
+
+    <div class="options">
+
+        <div class="card">
+            <h2>Skin Concern Survey</h2>
+            <p>
+                Answer questions about your skin
+                and explore helpful educational resources.
+            </p>
+
+            <button onclick="showSection('survey')">
+                Start Survey
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Explore Conditions</h2>
+            <p>
+                Learn about common skin conditions,
+                symptoms, and skin health.
+            </p>
+
+            <button onclick="showSection('conditions')">
+                Explore Conditions
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="survey" class="section">
+
+    <h2>Skin Concern Survey</h2>
+
+    <p>
+        Tell us about your skin concern.
+        This survey is for educational purposes
+        and cannot diagnose a medical condition.
+    </p>
+
+    <form id="skinForm">
+
+        <div class="question">
+
+            <label for="color">
+                What color is the affected area?
+            </label>
+
+            <select id="color" required>
+                <option value="">Select an answer</option>
+                <option>Red or pink</option>
+                <option>Brown or darker</option>
+                <option>White or lighter</option>
+                <option>Purple or bluish</option>
+                <option>Yellowish</option>
+                <option>Similar to surrounding skin</option>
+                <option>Not sure</option>
+            </select>
+
+        </div>
+
+        <div class="question">
+
+            <label for="texture">
+                What does the affected skin look or feel like?
+            </label>
+
+            <select id="texture" required>
+                <option value="">Select an answer</option>
+                <option>Dry or flaky</option>
+                <option>Raised or bumpy</option>
+                <option>Smooth</option>
+                <option>Scaly</option>
+                <option>Blistered</option>
+                <option>Cracked</option>
+                <option>Not sure</option>
+            </select>
+
+        </div>
+
+        <div class="question">
+
+            <label for="symptom">
+                What symptom are you experiencing?
+            </label>
+
+            <select id="symptom" required>
+                <option value="">Select an answer</option>
+                <option>Itching</option>
+                <option>Pain</option>
+                <option>Burning</option>
+                <option>Swelling</option>
+                <option>No symptoms</option>
+                <option>Other or not sure</option>
+            </select>
+
+        </div>
+
+        <div class="question">
+
+            <label for="location">
+                Where is the affected area?
+            </label>
+
+            <select id="location" required>
+                <option value="">Select an answer</option>
+                <option>Face</option>
+                <option>Arms or hands</option>
+                <option>Legs or feet</option>
+                <option>Chest or back</option>
+                <option>Scalp</option>
+                <option>Multiple areas</option>
+                <option>Other</option>
+            </select>
+
+        </div>
+
+        <div class="question">
+
+            <label for="duration">
+                How long have you noticed the issue?
+            </label>
+
+            <select id="duration" required>
+                <option value="">Select an answer</option>
+                <option>Less than 24 hours</option>
+                <option>A few days</option>
+                <option>Several weeks</option>
+                <option>Months or longer</option>
+                <option>Not sure</option>
+            </select>
+
+        </div>
+
+        <button type="submit">
+            View My Summary
+        </button>
+
+    </form>
+
+    <div id="results" role="status" aria-live="polite"></div>
+
+</section>
+
+<section id="conditions" class="section">
+
+    <h2>Explore Skin Conditions</h2>
+
+    <p>
+        Our educational skin condition library
+        is currently being developed.
+    </p>
+
+    <h3>Coming Soon</h3>
+
+    <ul>
+        <li>Acne</li>
+        <li>Eczema</li>
+        <li>Psoriasis</li>
+        <li>Contact Dermatitis</li>
+        <li>Rosacea</li>
+    </ul>
+
+</section>
+
+<footer>
+
+    <p>
+        WhatSkin You | Student-Created Skin Health Project
+    </p>
+
+    <p>
+        Educational purposes only.
+        Not a medical diagnosis.
+        For medical concerns, consult a healthcare professional.
+        For emergencies, contact emergency services.
+    </p>
+
+</footer>
+
+<script>
+
+function showSection(id) {
+
+    document.getElementById("survey").style.display = "none";
+    document.getElementById("conditions").style.display = "none";
+
+    const section = document.getElementById(id);
+    section.style.display = "block";
+
+    section.scrollIntoView({ behavior: "smooth" });
+
+}
+
+document.getElementById("skinForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const color = document.getElementById("color").value;
+    const texture = document.getElementById("texture").value;
+    const symptom = document.getElementById("symptom").value;
+    const location = document.getElementById("location").value;
+    const duration = document.getElementById("duration").value;
+
+    const results = document.getElementById("results");
+
+    results.replaceChildren();
+
+    const heading = document.createElement("h3");
+    heading.textContent = "Your Skin Concern Summary";
+
+    const summary = document.createElement("p");
+    summary.textContent =
+        "You described an area that is " + color.toLowerCase() +
+        ", with a " + texture.toLowerCase() +
+        " appearance or texture. Your selected symptom is " +
+        symptom.toLowerCase() + ". Location: " + location +
+        ". Duration: " + duration + ".";
+
+    const note = document.createElement("p");
+    note.textContent =
+        "These answers cannot determine which skin condition you have. " +
+        "A qualified healthcare professional can assess your concern.";
+
+    results.append(heading, summary, note);
+
+});
+
+</script>
+
+</body>
+</html>
